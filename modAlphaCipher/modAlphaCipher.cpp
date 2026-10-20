@@ -1,15 +1,16 @@
 #include "modAlphaCipher.h"
+#include <cwctype>
 modAlphaCipher::modAlphaCipher(const std::wstring& skey)
 {
     for(unsigned i = 0; i < numAlpha.size(); i++) {
         alphaNum[numAlpha[i]] = i;
     }
-    key = convert(skey);
+    key = convert(getValidKey(skey));
 }
 
 std::wstring modAlphaCipher::encrypt(const std::wstring& open_text)
 {
-    std::vector<int> work = convert(open_text);
+    std::vector<int> work = convert(getValidOpenText(open_text));
     for(unsigned i = 0; i < work.size(); i++) {
         work[i] = (work[i] + key[i % key.size()]) % alphaNum.size();
     }
@@ -18,7 +19,7 @@ std::wstring modAlphaCipher::encrypt(const std::wstring& open_text)
 
 std::wstring modAlphaCipher::decrypt(const std::wstring& cipher_text)
 {
-    std::vector<int> work = convert(cipher_text);
+    std::vector<int> work = convert(getValidCipherText(cipher_text));
     for(unsigned i = 0; i < work.size(); i++) {
         work[i] = (work[i] + alphaNum.size() - key[i % key.size()]) % alphaNum.size();
     }
@@ -42,4 +43,42 @@ inline std::wstring modAlphaCipher::convert(const std::vector<int>& v)
         result.push_back(numAlpha[i]);
     }
     return result;
+}
+
+std::wstring modAlphaCipher::getValidKey(const std::wstring & s)
+{
+	if (s.empty())
+		throw cipher_error("Empty key");
+	std::wstring tmp(s);
+	for (auto & c:tmp) {
+		if (!iswalpha(c))
+			throw cipher_error("Invalid key ");
+		if (iswlower(c))
+			c = towupper(c);
+	}
+	return tmp;
+}
+
+std::wstring modAlphaCipher::getValidOpenText(const std::wstring & s)
+{
+	std::wstring tmp;
+	for (auto c:s) {
+		if (iswalpha(c)) {
+			tmp.push_back(towupper(c));
+		}
+	}
+	if (tmp.empty())
+		throw cipher_error("Empty open text");
+	return tmp;
+}
+
+std::wstring modAlphaCipher::getValidCipherText(const std::wstring & s)
+{
+	if (s.empty())
+		throw cipher_error("Empty cipher text");
+	for (auto c:s) {
+		if (!iswupper(c))
+			throw cipher_error("Invalid cipher text ");
+	}
+	return s;
 }

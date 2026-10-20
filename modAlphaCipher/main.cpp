@@ -24,35 +24,36 @@ int main(int argc, char** argv)
 
     wcout << L"Введите ключ: ";
     wcin >> key;
- 
-    if(!isValid(key)) {
-        wcerr << L"Ключ недействителен\n";
-        return 1;
-    }
-
-    wcout << L"Ключ загружен\n";
-    modAlphaCipher cipher(key);
-    do {
-        wcout << L"Шифр готов. Выберите операцию (0-выход, 1-зашифровать, 2-расшифровать): ";
-        wcin >> op;
-    
-        if(op > 2) {
-            cout << "Неправильная операция\n";
-        } else if(op > 0) {
-            cout << "Введите текст: ";
-            wcin >> text;
- 
-            if(isValid(text)) {
-                if(op == 1) {
-                wcout << L"Зашифрованный текст: " << endl;
-                wcout << cipher.encrypt(text) << endl;
-            } else {
-                wcout << L"Расшифрованный текст: " <<cipher.decrypt(text) << endl;
-            }
-        } else {
-            wcout << "Operation aborted: неправильный текст\n";
-        }
-        }
-    } while(op != 0);
-    return 0;
+	
+	try {
+		modAlphaCipher cipher(key);
+		wcout << L"Ключ загружен\n";
+	
+		do {
+			wcout << L"Шифр готов. Выберите операцию (0-выход, 1-зашифровать, 2-расшифровать): ";
+			wcin >> op;
+		
+			if(op > 2) {
+				cout << "Неправильная операция\n";
+			} else if(op > 0) {
+				wcout << L"Введите текст: ";
+				wcin.ignore();
+				getline(wcin, text);
+	 
+				try {
+					if(op == 1) {
+					wcout << L"Зашифрованный текст: " << cipher.encrypt(text) << endl;
+					} else {
+						wcout << L"Расшифрованный текст: " <<cipher.decrypt(text) << endl;
+					}
+				} catch (const cipher_error & e) {
+					wcerr << L"Ошибка операции: " << e.what() << endl;
+				}
+			}
+		} while(op != 0);
+	}catch (const cipher_error & e) {
+		wcerr << L"Ошибка инициализации ключа: " << e.what() << endl;
+		return 1;
+	}
+	return 0;
 }
