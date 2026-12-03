@@ -1,0 +1,361 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.4"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторная работа №4: Класс TableCipher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторная работа №4
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.4 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search",'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classTableCipher-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс TableCipher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Шифрование методом табличной маршрутной перестановки  
+ <a href="classTableCipher.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="TableCipher_8h_source.html">TableCipher.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a0e44b17b083f7ebfc610079f543dbbd8"><td class="memItemLeft" align="right" valign="top"><a id="a0e44b17b083f7ebfc610079f543dbbd8" name="a0e44b17b083f7ebfc610079f543dbbd8"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TableCipher</b> ()=delete</td></tr>
+<tr class="memdesc:a0e44b17b083f7ebfc610079f543dbbd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">конструктор без параметров <br /></td></tr>
+<tr class="separator:a0e44b17b083f7ebfc610079f543dbbd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a040d10a80b3cc657dd5861745e6913f4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableCipher.html#a040d10a80b3cc657dd5861745e6913f4">TableCipher</a> (int <a class="el" href="classTableCipher.html#aaba8d844f9bb60de90c823fdbf21bb4b">key</a>)</td></tr>
+<tr class="memdesc:a040d10a80b3cc657dd5861745e6913f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор для установки ключа  <a href="classTableCipher.html#a040d10a80b3cc657dd5861745e6913f4">Подробнее...</a><br /></td></tr>
+<tr class="separator:a040d10a80b3cc657dd5861745e6913f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53d34df7efc5adca17fc99a51f647911"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableCipher.html#a53d34df7efc5adca17fc99a51f647911">encrypt</a> (const std::wstring &amp;text)</td></tr>
+<tr class="memdesc:a53d34df7efc5adca17fc99a51f647911"><td class="mdescLeft">&#160;</td><td class="mdescRight">Зашифровывание  <a href="classTableCipher.html#a53d34df7efc5adca17fc99a51f647911">Подробнее...</a><br /></td></tr>
+<tr class="separator:a53d34df7efc5adca17fc99a51f647911"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2ebc9f07ea6148312fa41fb387582f0"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableCipher.html#af2ebc9f07ea6148312fa41fb387582f0">decrypt</a> (const std::wstring &amp;encrypted_text)</td></tr>
+<tr class="memdesc:af2ebc9f07ea6148312fa41fb387582f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расшифровывание  <a href="classTableCipher.html#af2ebc9f07ea6148312fa41fb387582f0">Подробнее...</a><br /></td></tr>
+<tr class="separator:af2ebc9f07ea6148312fa41fb387582f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:ab04f2a8753fb1a39eab7cf02f75a577e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableCipher.html#ab04f2a8753fb1a39eab7cf02f75a577e">getValidKey</a> (int <a class="el" href="classTableCipher.html#aaba8d844f9bb60de90c823fdbf21bb4b">key</a>, const std::wstring &amp;text)</td></tr>
+<tr class="memdesc:ab04f2a8753fb1a39eab7cf02f75a577e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация ключа  <a href="classTableCipher.html#ab04f2a8753fb1a39eab7cf02f75a577e">Подробнее...</a><br /></td></tr>
+<tr class="separator:ab04f2a8753fb1a39eab7cf02f75a577e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17f6b4c917a3b6524cd7439de10d82db"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableCipher.html#a17f6b4c917a3b6524cd7439de10d82db">getValidOpenText</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a17f6b4c917a3b6524cd7439de10d82db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация открытого текста  <a href="classTableCipher.html#a17f6b4c917a3b6524cd7439de10d82db">Подробнее...</a><br /></td></tr>
+<tr class="separator:a17f6b4c917a3b6524cd7439de10d82db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25cbe0b0ff35b469be951ab1bd627a01"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTableCipher.html#a25cbe0b0ff35b469be951ab1bd627a01">getValidCipherText</a> (const std::wstring &amp;s)</td></tr>
+<tr class="memdesc:a25cbe0b0ff35b469be951ab1bd627a01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидация зашифрованного текста  <a href="classTableCipher.html#a25cbe0b0ff35b469be951ab1bd627a01">Подробнее...</a><br /></td></tr>
+<tr class="separator:a25cbe0b0ff35b469be951ab1bd627a01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:aaba8d844f9bb60de90c823fdbf21bb4b"><td class="memItemLeft" align="right" valign="top"><a id="aaba8d844f9bb60de90c823fdbf21bb4b" name="aaba8d844f9bb60de90c823fdbf21bb4b"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>key</b></td></tr>
+<tr class="memdesc:aaba8d844f9bb60de90c823fdbf21bb4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">ключ <br /></td></tr>
+<tr class="separator:aaba8d844f9bb60de90c823fdbf21bb4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p >Шифрование методом табличной маршрутной перестановки </p>
+<p >Ключ устанавливается в конструкторе. Для зашифровывания и расшифровывания есть методы encrypt и decrypt. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a040d10a80b3cc657dd5861745e6913f4" name="a040d10a80b3cc657dd5861745e6913f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a040d10a80b3cc657dd5861745e6913f4">&#9670;&nbsp;</a></span>TableCipher()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TableCipher::TableCipher </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор для установки ключа </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Количество столбцов таблицы </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение cipher_error.">cipher_error</a>,если</td><td>ключ меньше или равен 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="af2ebc9f07ea6148312fa41fb387582f0" name="af2ebc9f07ea6148312fa41fb387582f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2ebc9f07ea6148312fa41fb387582f0">&#9670;&nbsp;</a></span>decrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring TableCipher::decrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>encrypted_text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Расшифровывание </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">encrypted_text</td><td>Зашифрованная строка </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Расшифрованная строка </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение cipher_error.">cipher_error</a>,если</td><td>текст пустой или ключ больше длины текста </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a53d34df7efc5adca17fc99a51f647911" name="a53d34df7efc5adca17fc99a51f647911"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53d34df7efc5adca17fc99a51f647911">&#9670;&nbsp;</a></span>encrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring TableCipher::encrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Зашифровывание </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Открытый текст. Не должен быть пустой строкой. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Зашифрованная строка </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение cipher_error.">cipher_error</a>,если</td><td>текст пустой или ключ больше длины текста </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a25cbe0b0ff35b469be951ab1bd627a01" name="a25cbe0b0ff35b469be951ab1bd627a01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25cbe0b0ff35b469be951ab1bd627a01">&#9670;&nbsp;</a></span>getValidCipherText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring TableCipher::getValidCipherText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация зашифрованного текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Зашифрованный текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Валидный зашифрованный текст </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение cipher_error.">cipher_error</a>,если</td><td>текст пустой </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab04f2a8753fb1a39eab7cf02f75a577e" name="ab04f2a8753fb1a39eab7cf02f75a577e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab04f2a8753fb1a39eab7cf02f75a577e">&#9670;&nbsp;</a></span>getValidKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TableCipher::getValidKey </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>text</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация ключа </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Ключ </td></tr>
+    <tr><td class="paramname">text</td><td>Текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Валидный ключ </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение cipher_error.">cipher_error</a>,если</td><td>размер ключа превышает длину текста </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a17f6b4c917a3b6524cd7439de10d82db" name="a17f6b4c917a3b6524cd7439de10d82db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17f6b4c917a3b6524cd7439de10d82db">&#9670;&nbsp;</a></span>getValidOpenText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring TableCipher::getValidOpenText </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валидация открытого текста </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>Открытый текст </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Валидный открытый текст </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс-исключение cipher_error.">cipher_error</a>,если</td><td>текст пустой </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="TableCipher_8h_source.html">TableCipher.h</a></li>
+<li>TableCipher.cpp</li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.4
+</small></address>
+</body>
+</html>
